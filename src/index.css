@@ -1,15 +1,3 @@
-:root {
-  /* COLORS */
-  --bg-color-main: #f8fafc;
-
-  /* FONT SIZES */
-  --font-xs: 0.5rem;
-  --font-sm: 1rem;
-  --font-md: 1.25rem;
-  --font-lg: 1.5rem;
-  --font-xl: 2rem;
-}
-
 html, body, #root {
   height: 100%;
 }
@@ -17,5 +5,4 @@ html, body, #root {
 body {
   margin: 0;
   font-family: 'Nunito', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  background: var(--bg-color-main);
 }
